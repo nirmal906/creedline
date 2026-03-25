@@ -1,0 +1,10 @@
+/* LTR styles for English */
+[dir="ltr"] {
+    direction: ltr;
+}
+
+/* Dropdown positioning */
+[dir="ltr"] .absolute.top-full {
+    right: 0;
+    left: auto;
+}

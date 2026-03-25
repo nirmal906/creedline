@@ -1,0 +1,41 @@
+/* RTL styles for Arabic */
+/* [dir="rtl"] { direction: rtl; } */ /* Removed: Redundant */
+
+/* Reverse flex direction for horizontal layouts only */
+[dir="rtl"] .flex:not(.flex-col):not(.flex-col-reverse) {
+    flex-direction: row-reverse;
+}
+
+/* Space utilities: Removed as Tailwind handles this automatically */
+/*
+[dir="rtl"] .space-x-6 > :not([hidden]) ~ :not([hidden]) { ... }
+[dir="rtl"] .space-x-8 > :not([hidden]) ~ :not([hidden]) { ... }
+*/
+
+/* Dropdown positioning: Removed as start-0 in HTML handles this */
+/*
+[dir="rtl"] .absolute.top-full { ... }
+*/
+
+/* Text alignment: Removed as Tailwind handles text-start automatically */
+/*
+[dir="rtl"] .text-start { ... }
+*/
+
+/* Search bar adjustments: Removed as HTML now uses ps-*, pe-*, start-* */
+/*
+[dir="rtl"] .pl-10 { ... }
+[dir="rtl"] .pr-4 { ... }
+[dir="rtl"] .inset-y-0.left-0.pl-3 { ... }
+*/
+
+/* Modal adjustments */
+[dir="rtl"] #signupModal .absolute.top-4.end-4 {
+    right: auto;
+    left: 1rem;
+}
+
+/* Removed: Redundant since Tailwind handles text-start */
+/*
+[dir="rtl"] #signupModal .text-start { ... }
+*/
